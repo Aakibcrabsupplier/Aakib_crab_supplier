@@ -3,115 +3,559 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aakib Crab Supplier | Fresh & Live Crabs</title>
+  <title>Aakib Crab Supplier | Fresh &amp; Live Mud Crabs — Mumbra, Thane</title>
+  <meta name="description" content="Fresh and live mud crab supplier in Mumbra, Thane, Maharashtra. Small, medium, and large crabs for wholesale, retail, hotels, and restaurants." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
-    body { background: #0f293a; color: #ffffff; line-height: 1.5; }
+    :root {
+      --bg-page: #fffaf5;
+      --bg-surface: #ffffff;
+      --bg-soft: #fff1e6;
+      --ink-dark: #0f2438;
+      --ink-muted: #52677a;
+      --coral: #ff5a36;
+      --coral-dark: #e04320;
+      --sun: #ffb703;
+      --line: rgba(15, 36, 56, 0.09);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(180deg, #fff4eb 0%, var(--bg-page) 45%, #f7fbff 100%);
+      color: var(--ink-dark);
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
     header {
-      background: linear-gradient(135deg, #0b3c5d, #145374);
-      padding: 28px 18px;
-      text-align: center;
-      border-bottom: 3px solid #ff7b54;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(12px);
+      background: rgba(255, 250, 245, 0.88);
+      border-bottom: 1px solid var(--line);
     }
-    header h1 { font-size: 26px; margin-bottom: 6px; }
-    header p { font-size: 14px; color: #d9f0ff; }
-    .container { max-width: 720px; margin: 0 auto; padding: 16px; }
-    .card {
-      background: #163a52;
-      border-radius: 12px;
-      padding: 16px;
-      margin-bottom: 16px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
-    }
-    .card h2 { font-size: 20px; margin-bottom: 8px; color: #ffb26b; }
-    .product {
+
+    .nav {
       display: flex;
-      gap: 14px;
       align-items: center;
-      flex-wrap: wrap;
+      justify-content: space-between;
+      padding: 15px 0;
+      gap: 12px;
     }
-    .product img {
-      width: 140px;
-      height: 110px;
-      object-fit: cover;
-      border-radius: 8px;
-      background: #0b2230;
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--ink-dark);
     }
-    .product-info { flex: 1; min-width: 200px; }
-    .product-info h3 { font-size: 18px; margin-bottom: 6px; }
-    .product-info p { font-size: 14px; color: #e6f4ff; margin-bottom: 4px; }
-    .btn {
-      display: inline-block;
-      margin-top: 12px;
-      background: #25d366;
-      color: #072112;
-      font-weight: bold;
+
+    .location-pill {
+      background: var(--bg-soft);
+      color: var(--coral-dark);
+      border: 1px solid rgba(255, 90, 54, 0.25);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+    }
+
+    .nav-btn {
       text-decoration: none;
-      padding: 12px 18px;
-      border-radius: 8px;
-      font-size: 15px;
+      background: var(--coral);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 10px 16px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(255, 90, 54, 0.25);
+      transition: 0.2s ease;
+      white-space: nowrap;
     }
-    footer { text-align: center; padding: 18px; font-size: 13px; color: #a9cce3; }
+
+    .nav-btn:hover {
+      background: var(--coral-dark);
+      transform: translateY(-1px);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 56px 0 42px;
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: linear-gradient(90deg, rgba(255, 90, 54, 0.14), rgba(255, 183, 3, 0.2));
+      color: var(--coral-dark);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4.5vw, 3.05rem);
+      line-height: 1.12;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+
+    h1 span {
+      background: linear-gradient(90deg, var(--coral), #ff8c24);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      color: var(--ink-muted);
+      font-size: 1rem;
+      max-width: 570px;
+      margin-bottom: 24px;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-primary {
+      text-decoration: none;
+      background: linear-gradient(135deg, var(--coral), #ff7b29);
+      color: #ffffff;
+      font-weight: 700;
+      padding: 13px 22px;
+      border-radius: 12px;
+      box-shadow: 0 10px 24px rgba(255, 90, 54, 0.28);
+      transition: 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      text-decoration: none;
+      background: var(--bg-surface);
+      color: var(--ink-dark);
+      border: 1px solid rgba(15, 36, 56, 0.14);
+      font-weight: 700;
+      padding: 13px 20px;
+      border-radius: 12px;
+      transition: 0.2s ease;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--coral);
+      color: var(--coral-dark);
+    }
+
+    .summary-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: 0 16px 36px rgba(15, 36, 56, 0.06);
+    }
+
+    .summary-card h3 {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--coral-dark);
+      margin-bottom: 14px;
+    }
+
+    .summary-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .summary-list li {
+      background: var(--bg-page);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.92rem;
+    }
+
+    /* Sections */
+    section {
+      padding: 42px 0;
+    }
+
+    .section-title {
+      margin-bottom: 24px;
+    }
+
+    .section-title h2 {
+      font-size: 1.65rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    .section-title p {
+      color: var(--ink-muted);
+      font-size: 0.96rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 18px;
+      box-shadow: 0 10px 26px rgba(15, 36, 56, 0.05);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 34px rgba(255, 90, 54, 0.12);
+    }
+
+    .crab-photo {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      border-radius: 14px;
+      margin-bottom: 14px;
+      display: block;
+      background: var(--bg-soft);
+    }
+
+    .tag-pill {
+      display: inline-block;
+      align-self: flex-start;
+      background: var(--bg-soft);
+      color: var(--coral-dark);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: var(--ink-muted);
+      font-size: 0.92rem;
+    }
+
+    /* Price & Pcs Box inside Grade Cards */
+    .spec-box {
+      background: var(--bg-page);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px 14px;
+      display: grid;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .spec-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.92rem;
+    }
+
+    .spec-row span {
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    .spec-row strong {
+      color: var(--ink-dark);
+      font-weight: 800;
+    }
+
+    .price-highlight {
+      color: var(--coral-dark) !important;
+      font-size: 1.05rem;
+    }
+
+    .card-btn {
+      margin-top: auto;
+      text-decoration: none;
+      text-align: center;
+      background: var(--bg-soft);
+      color: var(--coral-dark);
+      border: 1px solid rgba(255, 90, 54, 0.25);
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 10px 14px;
+      border-radius: 11px;
+      transition: 0.2s ease;
+    }
+
+    .card-btn:hover {
+      background: var(--coral);
+      color: #ffffff;
+    }
+
+    /* Banner CTA */
+    .cta-banner {
+      background: linear-gradient(120deg, #ff5a36 0%, #ff8c24 100%);
+      color: #ffffff;
+      border-radius: 24px;
+      padding: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      box-shadow: 0 16px 34px rgba(255, 90, 54, 0.24);
+    }
+
+    .cta-banner h2 {
+      font-size: 1.6rem;
+      margin-bottom: 6px;
+    }
+
+    .cta-banner p {
+      opacity: 0.95;
+      font-size: 0.96rem;
+    }
+
+    .btn-white {
+      text-decoration: none;
+      background: #ffffff;
+      color: var(--coral-dark);
+      font-weight: 800;
+      padding: 13px 22px;
+      border-radius: 12px;
+      transition: 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn-white:hover {
+      background: #fff4eb;
+      transform: translateY(-2px);
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 24px 0 36px;
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 0.86rem;
+    }
+
+    @media (max-width: 820px) {
+      .hero {
+        grid-template-columns: 1fr;
+        padding-top: 36px;
+      }
+
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
 <body>
-
   <header>
-    <h1>Aakib Crab Supplier 🦀</h1>
-    <p>Fresh &amp; Live Crab Supplier | Wholesale, Retail, Hotel &amp; Restaurants</p>
+    <div class="container nav">
+      <div class="brand">
+        <span>🦀 Aakib Crab Supplier</span>
+        <span class="location-pill">Mumbra • Thane</span>
+      </div>
+      <a class="nav-btn" href="https://wa.me/918369586127?text=Hello%20Aakib%20Crab%20Supplier%2C%20I%20want%20to%20order%20fresh%20crabs." target="_blank" rel="noopener">
+        Order Now
+      </a>
+    </div>
   </header>
 
-  <div class="container">
-    <div class="card">
-      <h2>About Us</h2>
-      <p>We supply fresh &amp; live crabs across Mumbra, Thane &amp; All Over Maharashtra. Our focus is on timely delivery and consistent 200+ kg stock availability.</p>
-    </div>
-
-    <div class="card">
-      <div class="product">
-        <img src="small.jpg" alt="Live Mud Crab Small Size" />
-        <div class="product-info">
-          <h3>Live Mud Crab 🦀 — Small Size (9–10 pcs per kg)</h3>
-          <p><strong>Rate:</strong> Starting from ₹350+ / ₹350+ per kg (Min Order: 50kg+)</p>
-          <p><strong>Service Area:</strong> Mumbra, Thane &amp; All Over Maharashtra</p>
+  <main>
+    <section class="hero">
+      <div class="container" style="padding: 0;">
+        <div class="badge">Fresh &amp; Live Mud Crabs • Maharashtra</div>
+        <h1>Taaza &amp; Live Crabs For <span>Wholesale, Retail &amp; Hotels</span></h1>
+        <p>
+          Mumbra, Thane, Maharashtra se fresh aur active mud crabs ki reliable supply — bulk buyers, local customers, hotels, aur restaurants ke liye sorted sizes mein.
+        </p>
+        <div class="btn-group">
+          <a class="btn-primary" href="https://wa.me/918369586127?text=Hello%20Aakib%20Crab%20Supplier%2C%20please%20share%20today%27s%20crab%20availability%20and%20rates." target="_blank" rel="noopener">
+            WhatsApp +91 8369586127
+          </a>
+          <a class="btn-outline" href="#grades">Explore Crab Sizes</a>
         </div>
       </div>
-    </div>
 
-    <div class="card">
-      <div class="product">
-        <img src="medium.jpg" alt="Live Mud Crab Medium Size" />
-        <div class="product-info">
-          <h3>Live Mud Crab 🦀 — Medium Size (7–8 pcs per kg)</h3>
-          <p><strong>Rate:</strong> Starting from ₹420+ per kg (Min Order: 50kg+)</p>
-          <p><strong>Service Area:</strong> Mumbra, Thane &amp; All Over Maharashtra</p>
+      <aside class="summary-card">
+        <h3>Quick Supply Info</h3>
+        <ul class="summary-list">
+          <li><span>Area</span><strong>Mumbra, Thane, MH</strong></li>
+          <li><span>Sizes</span><strong>Small, Medium &amp; Large</strong></li>
+          <li><span>Supply Type</span><strong>Wholesale, Retail &amp; HoReCa</strong></li>
+          <li><span>Booking</span><strong>+91 8369586127</strong></li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="grades">
+      <div class="container">
+        <div class="section-title">
+          <h2>Available Crab Grades</h2>
+          <p>Apni zaroorat ke hisaab se size chunein aur seedha WhatsApp par book karein.</p>
+        </div>
+
+        <div class="grid-3">
+          <!-- Small Crabs -->
+          <div class="card">
+            <img class="crab-photo" src="small.jpg" alt="Small live mud crabs from Aakib Crab Supplier" />
+            <span class="tag-pill">Small Size</span>
+            <h3>Small Live Crabs</h3>
+            <div class="spec-box">
+              <div class="spec-row">
+                <span>Price</span>
+                <strong class="price-highlight">₹350 / kg</strong>
+              </div>
+              <div class="spec-row">
+                <span>Pcs / Per Kg</span>
+                <strong>12 – 13 Pcs</strong>
+              </div>
+            </div>
+            <a class="card-btn" href="https://wa.me/918369586127?text=Hello%20Aakib%20Crab%20Supplier%2C%20I%20want%20to%20order%20Small%20Live%20Crabs." target="_blank" rel="noopener">
+              Order Small Crabs
+            </a>
+          </div>
+
+          <!-- Medium Crabs -->
+          <div class="card">
+            <img class="crab-photo" src="medium.jpg" alt="Medium live mud crabs from Aakib Crab Supplier" />
+            <span class="tag-pill">Medium Size</span>
+            <h3>Medium Live Crabs</h3>
+            <div class="spec-box">
+              <div class="spec-row">
+                <span>Price</span>
+                <strong class="price-highlight">₹420 / kg</strong>
+              </div>
+              <div class="spec-row">
+                <span>Pcs / Per Kg</span>
+                <strong>7 – 8 Pcs</strong>
+              </div>
+            </div>
+            <a class="card-btn" href="https://wa.me/918369586127?text=Hello%20Aakib%20Crab%20Supplier%2C%20I%20want%20to%20order%20Medium%20Live%20Crabs." target="_blank" rel="noopener">
+              Order Medium Crabs
+            </a>
+          </div>
+
+          <!-- Large Crabs -->
+          <div class="card">
+            <img class="crab-photo" src="large.jpg" alt="Large live mud crabs from Aakib Crab Supplier" />
+            <span class="tag-pill">Large Size</span>
+            <h3>Large Live Crabs</h3>
+            <div class="spec-box">
+              <div class="spec-row">
+                <span>Price</span>
+                <strong class="price-highlight">₹500/ kg</strong>
+              </div>
+              <div class="spec-row">
+                <span>Pcs / Per Kg</span>
+                <strong>5 – 7 Pcs</strong>
+              </div>
+            </div>
+            <a class="card-btn" href="https://wa.me/918369586127?text=Hello%20Aakib%20Crab%20Supplier%2C%20I%20want%20to%20order%20Large%20Live%20Crabs." target="_blank" rel="noopener">
+              Order Large Crabs
+            </a>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="card">
-      <div class="product">
-        <img src="large.jpg" alt="Live Mud Crab Large Size" />
-        <div class="product-info">
-          <h3>Live Mud Crab 🦀 — Large Size (4–5 pcs per kg)</h3>
-          <p><strong>Rate:</strong> Starting from ₹550+ per kg (Min Order: 50kg+)</p>
-          <p><strong>Service Area:</strong> Mumbra, Thane &amp; All Over Maharashtra</p>
+    <section>
+      <div class="container">
+        <div class="section-title">
+          <h2>Why Choose Us</h2>
+          <p>Clean presentation, direct contact, aur steady stock handling.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <span class="tag-pill">Live Quality</span>
+            <h3>Fresh &amp; Active Stock</h3>
+            <p>Dhyan se handle kiye gaye live crabs taaki customers ko fresh maal mile.</p>
+          </div>
+          <div class="card">
+            <span class="tag-pill">All Buyers</span>
+            <h3>Wholesale &amp; Retail</h3>
+            <p>Hotels, restaurants, retailers, aur individual buyers sabke liye supportive service.</p>
+          </div>
+          <div class="card">
+            <span class="tag-pill">Direct Chat</span>
+            <h3>Quick WhatsApp Inquiry</h3>
+            <p>Aaj ke stock aur order details ke liye seedha WhatsApp par message karein.</p>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="card">
-      <h2>Order / Inquiry</h2>
-      <p><strong>Call / WhatsApp:</strong> +91 8369586127</p>
-      <p><strong>Timings:</strong> Open 24/7</p>
-      <p><strong>Service Area:</strong> Mumbra, Thane &amp; All Over Maharashtra</p>
-      <a class="btn" href="https://wa.me/918369586127?text=Hello%20Aakib%20Crab%20Supplier%2C%20I%20want%20to%20order%20live%20mud%20crabs.">Order on WhatsApp</a>
-    </div>
-  </div>
+    <section>
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Aaj Ka Stock &amp; Rate Janna Hai?</h2>
+            <p>Aakib Crab Supplier • Mumbra, Thane, Maharashtra • WhatsApp: +91 8369586127</p>
+          </div>
+          <a class="btn-white" href="https://wa.me/918369586127?text=Hello%20Aakib%20Crab%20Supplier%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener">
+            Message on WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <footer>
-    © 2026 Aakib Crab Supplier. All rights reserved.
+    <div class="container">
+      <p>© 2026 Aakib Crab Supplier • Mumbra, Thane, Maharashtra</p>
+    </div>
   </footer>
-
 </body>
-</html>
+                                         </html>
+                                         
